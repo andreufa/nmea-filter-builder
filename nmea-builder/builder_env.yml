@@ -1,0 +1,6 @@
+listen_port: 45555
+out_server_host: 127.0.0.1
+out_server_port: 45678
+enable_output: true
+nmea_send_interval_ms: 1000
+nmea_prefix: LN
