@@ -1,0 +1,232 @@
+[DEBUG parse_nmea_line] Count=14, First part: $LNRMC
+[DEBUG parse_nmea_line] type_str: $LNRMC
+[DEBUG parse_nmea_line] strstr RMC: 1
+[DEBUG parse_nmea_line] strstr GGA: 0
+[DEBUG parse_nmea_line] Found RMC, calling parse_rmc
+[DEBUG RMC] Count: 14
+[DEBUG RMC] parts[0]: $LNRMC
+[DEBUG RMC] parts[1]: 090449.90
+[DEBUG RMC] parts[2]: A
+[DEBUG RMC] parts[3]: 6434.8961469
+[DEBUG RMC] parts[4]: N
+[DEBUG RMC] parts[5]: 03945.8115402
+[DEBUG RMC] parts[6]: E
+[DEBUG RMC] parts[7]: 4.15
+[DEBUG RMC] parts[8]: 293.82
+[DEBUG RMC] parts[9]: 020725
+[DEBUG RMC] Lat: 64.930564, Lon: 40.221641, Speed: 4.150000, Time: 32689900, Valid: 1
+[DEBUG parse_nmea_line] parse_rmc returned: 1
+[DEBUG 3] Parse result: 1
+[DEBUG 1] Entering merger_process_line
+[DEBUG 2] Line: $LNGGA,090449.90,6434.8961469,N,03945.8115402,E,1,03,1.0,-3.114,M,13.114,M,0.0,0000*73
+[DEBUG parse_nmea_line] Input: $LNGGA,090449.90,6434.8961469,N,03945.8115402,E,1,03,1.0,-3.114,M,13.114,M,0.0,0000*73
+[DEBUG parse_nmea_line] Count=15, First part: $LNGGA
+[DEBUG parse_nmea_line] type_str: $LNGGA
+[DEBUG parse_nmea_line] strstr RMC: 0
+[DEBUG parse_nmea_line] strstr GGA: 1
+[DEBUG parse_nmea_line] Found GGA, calling parse_gga
+[DEBUG GGA] Count: 15
+[DEBUG GGA] parts[0]: $LNGGA
+[DEBUG GGA] parts[1]: 090449.90
+[DEBUG GGA] parts[2]: 6434.8961469
+[DEBUG GGA] parts[3]: N
+[DEBUG GGA] parts[4]: 03945.8115402
+[DEBUG GGA] parts[5]: E
+[DEBUG GGA] parts[6]: 1
+[DEBUG GGA] parts[7]: 03
+[DEBUG GGA] parts[8]: 1.0
+[DEBUG GGA] parts[9]: -3.114
+[DEBUG GGA] parts[10]: M
+[DEBUG GGA] parts[11]: 13.114
+[DEBUG GGA] Lat: 64.930564, Lon: 40.221641, Time: 32689900, Fix: 1, Satellites: 3, Alt: -3.114000
+[DEBUG parse_nmea_line] parse_gga returned: 1
+[DEBUG 3] Parse result: 1
+[Raw] Lat: 64.930564, Lon: 40.221641, Speed: 4.15 m/s, Satellites: 3
+[DEBUG 1] Entering merger_process_line
+[DEBUG 2] Line: $LNRMC,090449.95,A,6434.8959901,N,03945.8122700,E,2.64,292.42,020725,0.0,E,A,V*55
+[DEBUG parse_nmea_line] Input: $LNRMC,090449.95,A,6434.8959901,N,03945.8122700,E,2.64,292.42,020725,0.0,E,A,V*55
+[DEBUG parse_nmea_line] Count=14, First part: $LNRMC
+[DEBUG parse_nmea_line] type_str: $LNRMC
+[DEBUG parse_nmea_line] strstr RMC: 1
+[DEBUG parse_nmea_line] strstr GGA: 0
+[DEBUG parse_nmea_line] Found RMC, calling parse_rmc
+[DEBUG RMC] Count: 14
+[DEBUG RMC] parts[0]: $LNRMC
+[DEBUG RMC] parts[1]: 090449.95
+[DEBUG RMC] parts[2]: A
+[DEBUG RMC] parts[3]: 6434.8959901
+[DEBUG RMC] parts[4]: N
+[DEBUG RMC] parts[5]: 03945.8122700
+[DEBUG RMC] parts[6]: E
+[DEBUG RMC] parts[7]: 2.64
+[DEBUG RMC] parts[8]: 292.42
+[DEBUG RMC] parts[9]: 020725
+[DEBUG RMC] Lat: 64.930560, Lon: 40.221661, Speed: 2.640000, Time: 32689950, Valid: 1
+[DEBUG parse_nmea_line] parse_rmc returned: 1
+[DEBUG 3] Parse result: 1
+[DEBUG 1] Entering merger_process_line
+[DEBUG 2] Line: $LNGGA,090449.95,6434.8959901,N,03945.8122700,E,1,03,1.0,-3.114,M,13.114,M,0.0,0000*7B
+[DEBUG parse_nmea_line] Input: $LNGGA,090449.95,6434.8959901,N,03945.8122700,E,1,03,1.0,-3.114,M,13.114,M,0.0,0000*7B
+[DEBUG parse_nmea_line] Count=15, First part: $LNGGA
+[DEBUG parse_nmea_line] type_str: $LNGGA
+[DEBUG parse_nmea_line] strstr RMC: 0
+[DEBUG parse_nmea_line] strstr GGA: 1
+[DEBUG parse_nmea_line] Found GGA, calling parse_gga
+[DEBUG GGA] Count: 15
+[DEBUG GGA] parts[0]: $LNGGA
+[DEBUG GGA] parts[1]: 090449.95
+[DEBUG GGA] parts[2]: 6434.8959901
+[DEBUG GGA] parts[3]: N
+[DEBUG GGA] parts[4]: 03945.8122700
+[DEBUG GGA] parts[5]: E
+[DEBUG GGA] parts[6]: 1
+[DEBUG GGA] parts[7]: 03
+[DEBUG GGA] parts[8]: 1.0
+[DEBUG GGA] parts[9]: -3.114
+[DEBUG GGA] parts[10]: M
+[DEBUG GGA] parts[11]: 13.114
+[DEBUG GGA] Lat: 64.930560, Lon: 40.221661, Time: 32689950, Fix: 1, Satellites: 3, Alt: -3.114000
+[DEBUG parse_nmea_line] parse_gga returned: 1
+[DEBUG 3] Parse result: 1
+[Raw] Lat: 64.930560, Lon: 40.221661, Speed: 2.64 m/s, Satellites: 3
+[DEBUG 1] Entering merger_process_line
+[DEBUG 2] Line: $GPGGA,090450.000,6434.902,N,03945.813,E,9,58,0.0,28.540,M,0.0,M,,*5C
+[DEBUG parse_nmea_line] Input: $GPGGA,090450.000,6434.902,N,03945.813,E,9,58,0.0,28.540,M,0.0,M,,*5C
+[DEBUG parse_nmea_line] Count=14, First part: $GPGGA
+[DEBUG parse_nmea_line] type_str: $GPGGA
+[DEBUG parse_nmea_line] strstr RMC: 0
+[DEBUG parse_nmea_line] strstr GGA: 1
+[DEBUG parse_nmea_line] Found GGA, calling parse_gga
+[DEBUG GGA] Count: 14
+[DEBUG GGA] parts[0]: $GPGGA
+[DEBUG GGA] parts[1]: 090450.000
+[DEBUG GGA] parts[2]: 6434.902
+[DEBUG GGA] parts[3]: N
+[DEBUG GGA] parts[4]: 03945.813
+[DEBUG GGA] parts[5]: E
+[DEBUG GGA] parts[6]: 9
+[DEBUG GGA] parts[7]: 58
+[DEBUG GGA] parts[8]: 0.0
+[DEBUG GGA] parts[9]: 28.540
+[DEBUG GGA] parts[10]: M
+[DEBUG GGA] parts[11]: 0.0
+[DEBUG GGA] Lat: 64.930720, Lon: 40.221680, Time: 32690000, Fix: 9, Satellites: 58, Alt: 28.540000
+[DEBUG parse_nmea_line] parse_gga returned: 1
+[DEBUG 3] Parse result: 1
+[DEBUG 1] Entering merger_process_line
+[DEBUG 2] Line: $GPRMC,090450.000,A,6434.902,N,03945.813,E,0.00,0.00,020725,,*11
+[DEBUG parse_nmea_line] Input: $GPRMC,090450.000,A,6434.902,N,03945.813,E,0.00,0.00,020725,,*11
+[DEBUG parse_nmea_line] Count=11, First part: $GPRMC
+[DEBUG parse_nmea_line] type_str: $GPRMC
+[DEBUG parse_nmea_line] strstr RMC: 1
+[DEBUG parse_nmea_line] strstr GGA: 0
+[DEBUG parse_nmea_line] Found RMC, calling parse_rmc
+[DEBUG RMC] Count: 11
+[DEBUG RMC] parts[0]: $GPRMC
+[DEBUG RMC] parts[1]: 090450.000
+[DEBUG RMC] parts[2]: A
+[DEBUG RMC] parts[3]: 6434.902
+[DEBUG RMC] parts[4]: N
+[DEBUG RMC] parts[5]: 03945.813
+[DEBUG RMC] parts[6]: E
+[DEBUG RMC] parts[7]: 0.00
+[DEBUG RMC] parts[8]: 0.00
+[DEBUG RMC] parts[9]: 020725
+[DEBUG RMC] Lat: 64.930720, Lon: 40.221680, Speed: 0.000000, Time: 32690000, Valid: 1
+[DEBUG parse_nmea_line] parse_rmc returned: 1
+[DEBUG 3] Parse result: 1
+[Raw] Lat: 64.930720, Lon: 40.221680, Speed: 0.00 m/s, Satellites: 58
+[DEBUG 1] Entering merger_process_line
+[DEBUG 2] Line: $LNRMC,090450.05,A,6434.8956754,N,03945.8125329,E,1.75,292.42,020725,0.0,E,A,V*5E
+[DEBUG parse_nmea_line] Input: $LNRMC,090450.05,A,6434.8956754,N,03945.8125329,E,1.75,292.42,020725,0.0,E,A,V*5E
+[DEBUG parse_nmea_line] Count=14, First part: $LNRMC
+[DEBUG parse_nmea_line] type_str: $LNRMC
+[DEBUG parse_nmea_line] strstr RMC: 1
+[DEBUG parse_nmea_line] strstr GGA: 0
+[DEBUG parse_nmea_line] Found RMC, calling parse_rmc
+[DEBUG RMC] Count: 14
+[DEBUG RMC] parts[0]: $LNRMC
+[DEBUG RMC] parts[1]: 090450.05
+[DEBUG RMC] parts[2]: A
+[DEBUG RMC] parts[3]: 6434.8956754
+[DEBUG RMC] parts[4]: N
+[DEBUG RMC] parts[5]: 03945.8125329
+[DEBUG RMC] parts[6]: E
+[DEBUG RMC] parts[7]: 1.75
+[DEBUG RMC] parts[8]: 292.42
+[DEBUG RMC] parts[9]: 020725
+[DEBUG RMC] Lat: 64.930551, Lon: 40.221668, Speed: 1.750000, Time: 32690050, Valid: 1
+[DEBUG parse_nmea_line] parse_rmc returned: 1
+[DEBUG 3] Parse result: 1
+[DEBUG 1] Entering merger_process_line
+[DEBUG 2] Line: $LNGGA,090450.05,6434.8956754,N,03945.8125329,E,1,03,1.0,-3.114,M,13.114,M,0.0,0000*73
+[DEBUG parse_nmea_line] Input: $LNGGA,090450.05,6434.8956754,N,03945.8125329,E,1,03,1.0,-3.114,M,13.114,M,0.0,0000*73
+[DEBUG parse_nmea_line] Count=15, First part: $LNGGA
+[DEBUG parse_nmea_line] type_str: $LNGGA
+[DEBUG parse_nmea_line] strstr RMC: 0
+[DEBUG parse_nmea_line] strstr GGA: 1
+[DEBUG parse_nmea_line] Found GGA, calling parse_gga
+[DEBUG GGA] Count: 15
+[DEBUG GGA] parts[0]: $LNGGA
+[DEBUG GGA] parts[1]: 090450.05
+[DEBUG GGA] parts[2]: 6434.8956754
+[DEBUG GGA] parts[3]: N
+[DEBUG GGA] parts[4]: 03945.8125329
+[DEBUG GGA] parts[5]: E
+[DEBUG GGA] parts[6]: 1
+[DEBUG GGA] parts[7]: 03
+[DEBUG GGA] parts[8]: 1.0
+[DEBUG GGA] parts[9]: -3.114
+[DEBUG GGA] parts[10]: M
+[DEBUG GGA] parts[11]: 13.114
+[DEBUG GGA] Lat: 64.930551, Lon: 40.221668, Time: 32690050, Fix: 1, Satellites: 3, Alt: -3.114000
+[DEBUG parse_nmea_line] parse_gga returned: 1
+[DEBUG 3] Parse result: 1
+[Raw] Lat: 64.930551, Lon: 40.221668, Speed: 1.75 m/s, Satellites: 3
+[DEBUG 1] Entering merger_process_line
+[DEBUG 2] Line: $LNRMC,090450.10,A,6434.8957706,N,03945.8124045,E,1.75,292.42,020725,0.0,E,A,V*54
+[DEBUG parse_nmea_line] Input: $LNRMC,090450.10,A,6434.8957706,N,03945.8124045,E,1.75,292.42,020725,0.0,E,A,V*54
+[DEBUG parse_nmea_line] Count=14, First part: $LNRMC
+[DEBUG parse_nmea_line] type_str: $LNRMC
+[DEBUG parse_nmea_line] strstr RMC: 1
+[DEBUG parse_nmea_line] strstr GGA: 0
+[DEBUG parse_nmea_line] Found RMC, calling parse_rmc
+[DEBUG RMC] Count: 14
+[DEBUG RMC] parts[0]: $LNRMC
+[DEBUG RMC] parts[1]: 090450.10
+[DEBUG RMC] parts[2]: A
+[DEBUG RMC] parts[3]: 6434.8957706
+[DEBUG RMC] parts[4]: N
+[DEBUG RMC] parts[5]: 03945.8124045
+[DEBUG RMC] parts[6]: E
+[DEBUG RMC] parts[7]: 1.75
+[DEBUG RMC] parts[8]: 292.42
+[DEBUG RMC] parts[9]: 020725
+[DEBUG RMC] Lat: 64.930554, Lon: 40.221664, Speed: 1.750000, Time: 32690100, Valid: 1
+[DEBUG parse_nmea_line] parse_rmc returned: 1
+[DEBUG 3] Parse result: 1
+[DEBUG 1] Entering merger_process_line
+[DEBUG 2] Line: $LNGGA,090450.10,6434.8957706,N,03945.8124045,E,1,03,1.0,-3.114,M,13.114,M,0.0,0000*79
+[DEBUG parse_nmea_line] Input: $LNGGA,090450.10,6434.8957706,N,03945.8124045,E,1,03,1.0,-3.114,M,13.114,M,0.0,0000*79
+[DEBUG parse_nmea_line] Count=15, First part: $LNGGA
+[DEBUG parse_nmea_line] type_str: $LNGGA
+[DEBUG parse_nmea_line] strstr RMC: 0
+[DEBUG parse_nmea_line] strstr GGA: 1
+[DEBUG parse_nmea_line] Found GGA, calling parse_gga
+[DEBUG GGA] Count: 15
+[DEBUG GGA] parts[0]: $LNGGA
+[DEBUG GGA] parts[1]: 090450.10
+[DEBUG GGA] parts[2]: 6434.8957706
+[DEBUG GGA] parts[3]: N
+[DEBUG GGA] parts[4]: 03945.8124045
+[DEBUG GGA] parts[5]: E
+[DEBUG GGA] parts[6]: 1
+[DEBUG GGA] parts[7]: 03
+[DEBUG GGA] parts[8]: 1.0
+[DEBUG GGA] parts[9]: -3.114
+[DEBUG GGA] parts[10]: M
+[DEBUG GGA] parts[11]: 13.114
+[DEBUG GGA] Lat: 64.930554, Lon: 40.221664, Time: 32690100, Fix: 1, Satellites: 3, Alt: -3.114000
+[DEBUG parse_nmea_line] parse_gga returned: 1
+[DEBUG 3] Parse result: 1
+[Raw] Lat: 64.930554, Lon: 40.221664, Speed: 1.75 m/s, Satellites: 3

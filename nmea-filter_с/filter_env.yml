@@ -1,0 +1,11 @@
+# output_interval_ms - частота отправки отфильтрованных данных (мс)
+# in_server_port - порт для приема сырых NMEA данных
+# out_server_port - порт для отправки обработанных данных
+# window_size - размер окна для фильтрации (больше = глаже, но больше задержка)
+# max_angle_change_degrees - максимальное изменение угла в градусах/сек (ограничивает резкие повороты)
+
+output_interval_ms: 1000
+in_server_port: 12345
+out_server_port: 45555
+window_size: 60
+max_angle_change_degrees: 10.0
